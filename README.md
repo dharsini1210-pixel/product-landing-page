@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AeroPulse Pro — Product Landing Page
 
-## Getting Started
+A modern, responsive product landing page for **AeroPulse Pro** wireless ANC headphones, built as **Project 1** of my Frontend Web Development Internship at **SkillInfyTech**.
 
-First, run the development server:
+## Live Demo & Repository
+- **Live Website:** https://skillinfytech-productlanding.vercel.app/
+- **GitHub Repository:** https://github.com/dharsini1210-pixel/product-landing-page
 
+## Screenshots
+### Hero & Interactive Preview
+![AeroPulse Pro Hero Section](./Screenshots/Hero.png)
+
+### Models & Pricing (INR)
+![AeroPulse Pro Pricing Section](./Screenshots/Pricing.png)
+
+## Key Features
+- **Interactive Product Showcase:** Live color finish selector (`Cloud Silver`, `Midnight Matte`, `Sage Mist`) with matching SKU codes and preview styling.
+- **Listening Mode Preview Switcher:** Toggle between `ANC On`, `Transparency`, and `ANC Off` to view real-time battery playback estimates and acoustic status.
+- **Engineering & Acoustics Section:** Responsive 6-card grid highlighting hardware specs (`-48 dB` Adaptive ANC, `40mm` Bio-Cellulose drivers, `60-hour` battery, Bluetooth 5.4 Multipoint).
+- **What's in the Box:** Clear breakdown of included accessories and warranty coverage.
+- **Editions & Pricing (₹):** Three transparent product tiers (`AeroPulse Lite`, `AeroPulse Pro`, `AeroPulse Studio Bundle`) in Indian Rupees with interactive order selection feedback.
+- **FAQ Accordion & Responsive Layout:** Expandable Q&A section and mobile-friendly navigation across desktop, tablet, and mobile screens.
+
+## Tech Stack
+- **Framework:** Next.js (App Router) & React
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Icons:** Lucide React
+
+## Run Locally
 ```bash
+git clone [https://github.com/dharsini1210-pixel/product-landing-page.git](https://github.com/dharsini1210-pixel/product-landing-page.git)
+cd product-landing-page
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
